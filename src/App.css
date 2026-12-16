@@ -231,107 +231,105 @@
   border-color: #0b3d5c;
 }
 
-/* Fixed widths so EN/ZH labels do not shift the toolbar. */
+/* Compact fixed widths so EN/ZH labels stay stable without wasting space. */
 .map-fab-depth {
-  width: 8.6rem;
+  width: 5.6rem;
 }
 
 .map-fab-search {
-  width: 7.4rem;
+  width: 3.8rem;
 }
 
 .map-fab-weather {
-  width: 4.6rem;
+  width: 4rem;
 }
 
 .map-fab-locate {
-  width: 4.4rem;
+  width: 3.8rem;
 }
 
 .map-fab-report {
-  width: 4.4rem;
+  width: 3.8rem;
 }
 
 .map-fab-lang {
-  width: 2.6rem;
+  width: 2.4rem;
 }
 
 .map-toolbar-right {
   display: flex;
   flex-direction: column;
   align-items: stretch;
-  gap: 0.35rem;
+  gap: 0.3rem;
   flex-shrink: 0;
   pointer-events: auto;
   z-index: 1;
 }
 
 .map-fab-export {
-  width: 7.6rem;
-  padding: 0.4rem 0.5rem;
+  width: 4.6rem;
+  padding: 0.35rem 0.4rem;
 }
 
 .map-fab-account {
   flex-shrink: 0;
-  width: 7.6rem;
-  padding: 0.45rem 0.5rem;
-  white-space: normal;
+  width: 5.6rem;
+  padding: 0.35rem 0.4rem;
+  white-space: nowrap;
   line-height: 1.15;
   pointer-events: auto;
 }
 
-@media (max-width: 420px) {
+@media (max-width: 480px) {
   .map-fab {
-    padding: 0.4rem 0.35rem;
-    font-size: 0.68rem;
-  }
-
-  .map-fab-depth {
-    width: 7.4rem;
-  }
-
-  .map-fab-search {
-    width: 6.4rem;
-  }
-
-  .map-fab-weather {
-    width: 3.8rem;
-  }
-
-  .map-fab-locate {
-    width: 3.6rem;
-  }
-
-  .map-fab-report {
-    width: 3.6rem;
-  }
-
-  .map-fab-lang {
-    width: 2.3rem;
-  }
-
-  .map-toolbar {
-    gap: 0.35rem;
+    padding: 0.34rem 0.3rem;
+    font-size: 0.64rem;
   }
 
   .map-toolbar-left {
-    gap: 0.28rem;
+    gap: 0.24rem;
     /* Leave a clear column for Sign out (+ Export) on the right */
-    max-width: calc(100% - 8.2rem);
+    max-width: calc(100% - 6rem);
   }
 
-  .map-fab-account,
+  .map-fab-depth {
+    width: 4.9rem;
+  }
+
+  .map-fab-search {
+    width: 3.3rem;
+  }
+
+  .map-fab-weather {
+    width: 3.3rem;
+  }
+
+  .map-fab-locate {
+    width: 3.3rem;
+  }
+
+  .map-fab-report {
+    width: 3.3rem;
+  }
+
+  .map-fab-lang {
+    width: 2.1rem;
+  }
+
+  .map-toolbar {
+    gap: 0.3rem;
+    padding-left: 0.5rem;
+    padding-right: 0.5rem;
+  }
+
+  .map-fab-account {
+    width: 5.2rem;
+    font-size: 0.6rem;
+  }
+
   .map-fab-export {
-    width: 7.2rem;
-    font-size: 0.66rem;
-  }
-
-  /* Second wrap row: slightly indented so it reads as a toolbar continuation */
-  .map-toolbar-left .map-fab-weather,
-  .map-toolbar-left .map-fab-locate,
-  .map-toolbar-left .map-fab-report,
-  .map-toolbar-left .map-fab-lang {
-    margin-top: 0.05rem;
+    width: 4.2rem;
+    font-size: 0.6rem;
   }
 }
 

@@ -283,6 +283,8 @@ export function HongKongMap({
               type="button"
               className={`map-fab map-fab-depth${showDepth ? ' is-on' : ''}`}
               aria-pressed={showDepth}
+              aria-label={showDepth ? t('hideDepthAria') : t('showDepthAria')}
+              title={showDepth ? t('hideDepthAria') : t('showDepthAria')}
               onClick={() => setShowDepth((v) => !v)}
             >
               {showDepth ? t('hideDepth') : t('showDepth')}
@@ -292,7 +294,8 @@ export function HongKongMap({
               type="button"
               className={`map-fab map-fab-search${searchOpen || query.trim() ? ' is-on' : ''}`}
               aria-pressed={searchOpen}
-              aria-label={searchOpen ? t('closeSearch') : t('search')}
+              aria-label={searchOpen ? t('closeSearch') : t('searchAria')}
+              title={searchOpen ? t('closeSearch') : t('searchAria')}
               onClick={() => {
                 setWeatherOpen(false)
                 setSearchOpen((open) => !open)
